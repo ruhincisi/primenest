@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>PrimeNest | Tüm İlanlar</title>
+
+
+<meta name="description"
+content="PrimeNest premium gayrimenkul ilanlarını keşfedin.">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="pages.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="loader">
+
+<div class="loader-circle"></div>
+
+</div>
+
+
+
+
+<div class="scroll-progress"></div>
+
+
+
+
+
+
+<!-- HEADER -->
+
+
+<header>
+
+
+<nav class="navbar container">
+
+
+<a href="index.html" class="logo">
+
+
+<i class="fa-solid fa-city"></i>
+
+
+<span>
+
+PrimeNest
+
+</span>
+
+
+</a>
+
+
+
+
+
+<ul class="nav-links">
+
+
+<li>
+
+<a href="index.html">
+
+Ana Sayfa
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a class="active" href="properties.html">
+
+İlanlar
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="agents.html">
+
+Danışmanlar
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="about.html">
+
+Hakkımızda
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="contact.html">
+
+İletişim
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+
+
+<a href="properties.html" class="primary-btn">
+
+İlanları Keşfet
+
+</a>
+
+
+
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+<!-- PAGE BANNER -->
+
+
+<section class="page-banner">
+
+
+<div class="container">
+
+
+
+<span class="section-tag">
+
+PRIMENEST İLANLARI
+
+</span>
+
+
+
+
+<h1>
+
+Premium Gayrimenkuller
+
+</h1>
+
+
+
+
+<p>
+
+Türkiye'nin seçkin bölgelerindeki satılık ve kiralık gayrimenkulleri keşfedin.
+
+</p>
+
+
+
+
+
+<div class="breadcrumb">
+
+
+<a href="index.html">
+
+Ana Sayfa
+
+</a>
+
+
+
+<span>
+
+/
+
+</span>
+
+
+
+
+<span>
+
+İlanlar
+
+</span>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section><!-- FILTER AREA -->
+
+
+<section class="filters">
+
+
+<div class="container">
+
+
+
+<div class="filter-wrapper">
+
+
+
+<div class="filter-item">
+
+
+<label>
+
+Şehir
+
+</label>
+
+
+
+<select id="cityFilter">
+
+
+<option value="">
+
+Tüm Şehirler
+
+</option>
+
+
+<option>
+
+İstanbul
+
+</option>
+
+
+<option>
+
+Ankara
+
+</option>
+
+
+<option>
+
+İzmir
+
+</option>
+
+
+<option>
+
+Antalya
+
+</option>
+
+
+<option>
+
+Muğla
+
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="filter-item">
+
+
+<label>
+
+Gayrimenkul Türü
+
+</label>
+
+
+
+<select id="typeFilter">
+
+
+<option value="">
+
+Tümü
+
+</option>
+
+
+
+<option>
+
+Villa
+
+</option>
+
+
+
+<option>
+
+Daire
+
+</option>
+
+
+
+<option>
+
+Rezidans
+
+</option>
+
+
+
+<option>
+
+Arsa
+
+</option>
+
+
+
+<option>
+
+İşyeri
+
+</option>
+
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="filter-item">
+
+
+<label>
+
+Durum
+
+</label>
+
+
+
+<select id="categoryFilter">
+
+
+<option value="">
+
+Tümü
+
+</option>
+
+
+
+<option>
+
+Satılık
+
+</option>
+
+
+
+<option>
+
+Kiralık
+
+</option>
+
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="filter-item">
+
+
+<label>
+
+Arama
+
+</label>
+
+
+<input
+
+id="searchInput"
+
+type="text"
+
+placeholder="Villa, İstanbul, Bodrum...">
+
+
+</div>
+
+
+
+
+
+
+
+<button
+
+id="searchButton"
+
+class="primary-btn">
+
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+
+Ara
+
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- PROPERTIES -->
+
+
+<section>
+
+
+<div class="container">
+
+
+
+
+
+<div class="properties-top">
+
+
+
+<h2>
+
+
+<span id="propertyCount">
+
+0
+
+</span>
+
+
+İlan Bulundu
+
+
+</h2>
+
+
+
+
+
+
+
+<div class="right-tools">
+
+
+
+<select id="sortSelect">
+
+
+<option value="new">
+
+En Yeni
+
+</option>
+
+
+
+<option value="low">
+
+Fiyat Artan
+
+</option>
+
+
+
+<option value="high">
+
+Fiyat Azalan
+
+</option>
+
+
+
+<option value="area">
+
+Metrekare
+
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+<button id="gridView">
+
+
+<i class="fa-solid fa-table-cells"></i>
+
+
+</button>
+
+
+
+
+
+
+<button id="listView">
+
+
+<i class="fa-solid fa-list"></i>
+
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div
+
+id="propertyContainer"
+
+class="property-grid">
+
+
+
+<!-- JS BURAYA İLANLARI YÜKLEYECEK -->
+
+
+
+</div>
+
+
+
+
+
+
+<!-- PAGINATION -->
+
+
+<div class="pagination">
+
+
+
+<button class="page-btn active">
+
+1
+
+</button>
+
+
+
+<button class="page-btn">
+
+2
+
+</button>
+
+
+
+<button class="page-btn">
+
+3
+
+</button>
+
+
+
+<button class="page-btn">
+
+4
+
+</button>
+
+
+
+<button class="page-btn">
+
+<i class="fa-solid fa-angle-right"></i>
+
+</button>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section><!-- NEWSLETTER -->
+
+
+<section class="newsletter">
+
+
+<div class="container">
+
+
+<div class="newsletter-box">
+
+
+
+<span class="section-tag">
+
+GÜNCEL İLANLAR
+
+</span>
+
+
+
+
+<h2>
+
+Yeni Fırsatları Kaçırmayın
+
+</h2>
+
+
+
+
+<p>
+
+Yeni eklenen premium gayrimenkullerden ilk siz haberdar olun.
+
+</p>
+
+
+
+
+
+
+<form>
+
+
+<input
+
+type="email"
+
+placeholder="E-posta adresiniz">
+
+
+
+
+
+<button class="primary-btn">
+
+Abone Ol
+
+</button>
+
+
+
+</form>
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer class="footer">
+
+
+<div class="container">
+
+
+
+<div class="footer-grid">
+
+
+
+
+
+<div>
+
+
+
+<a href="index.html" class="logo">
+
+
+<i class="fa-solid fa-city"></i>
+
+
+<span>
+
+PrimeNest
+
+</span>
+
+
+</a>
+
+
+
+
+
+<p>
+
+Türkiye'nin premium emlak platformu.
+
+Güvenilir gayrimenkul çözümleri.
+
+</p>
+
+
+
+
+
+<div class="footer-social">
+
+
+<a href="#">
+
+<i class="fab fa-facebook-f"></i>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fab fa-linkedin-in"></i>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fab fa-x-twitter"></i>
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Kurumsal
+
+</h3>
+
+
+
+<ul>
+
+
+<li>
+
+<a href="about.html">
+
+Hakkımızda
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="agents.html">
+
+Danışmanlar
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="properties.html">
+
+İlanlar
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="contact.html">
+
+İletişim
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Kategoriler
+
+</h3>
+
+
+
+
+<ul>
+
+
+<li>
+
+<a href="#">
+
+Villa
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#">
+
+Daire
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#">
+
+Rezidans
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#">
+
+Arsa
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#">
+
+İşyeri
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+İletişim
+
+</h3>
+
+
+
+<ul class="contact-list">
+
+
+<li>
+
+<i class="fa-solid fa-location-dot"></i>
+
+İstanbul / Türkiye
+
+</li>
+
+
+
+<li>
+
+<i class="fa-solid fa-phone"></i>
+
++90 555 555 55 55
+
+</li>
+
+
+
+
+<li>
+
+<i class="fa-solid fa-envelope"></i>
+
+info@primenest.com
+
+</li>
+
+
+
+<li>
+
+<i class="fa-solid fa-clock"></i>
+
+09:00 - 18:00
+
+</li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="footer-bottom">
+
+
+<p>
+
+© 2026 PrimeNest • Tüm Hakları Saklıdır.
+
+</p>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+</footer>
+
+
+
+
+
+
+
+<button class="back-to-top">
+
+
+<i class="fa-solid fa-arrow-up"></i>
+
+
+</button>
+
+
+
+
+
+
+
+<script src="properties.js"></script>
+
+<script src="app.js"></script>
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
